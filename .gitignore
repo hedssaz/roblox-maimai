@@ -1,0 +1,6 @@
+__pycache__/
+.DS_Store
+tests/bin/
+tests/obj/
+assets/ids.json
+assets/sfx.json
