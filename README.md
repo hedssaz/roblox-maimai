@@ -1,4 +1,4 @@
-# aislop
+# aislop，100% vibecoding（仅代表本项目，别的项目都很优秀）
 
 ## 致谢
 
